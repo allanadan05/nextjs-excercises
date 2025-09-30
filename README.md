@@ -17,3 +17,7 @@ Sep 30, 2025
 
 ### Chapter 7: Adding Interactivity with State
 * https://nextjs.org/learn/react-foundations/updating-state
+  
+### Chapter 8: From React to Next.js
+* Create `package.json` with an empty object {}
+* run ```bash npm install react@latest react-dom@latest next@latest ```
